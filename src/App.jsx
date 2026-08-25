@@ -1,10 +1,11 @@
-import Contador from './componentes/Contador'
+// import Contador from './componentes/Contador'
+import Tarefas from './componentes/Tarefas'
 
 const App = () => {
   return (
     <div>
-      <Contador />
-
+      {/* <Contador /> */}
+      <Tarefas />
     </div>
   )
 }
